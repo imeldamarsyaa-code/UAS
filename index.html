@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Toko Buku Online</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header,
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .card {
+            border: 1px solid #ccc;
+            width: 200px;
+            padding: 10px;
+            display: inline-block;
+            margin: 10px;
+            text-align: center;
+        }
+
+        button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Toko Buku Online</h1>
+    </header>
+
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#">Kategori</a>
+        <a href="#">Tentang Kami</a>
+        <a href="#">Kontak</a>
+    </nav>
+
+    <section>
+        <h2>Buku Terpopuler</h2>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h3>Pemrograman Java</h3>
+            <p>Andi</p>
+            <p>Rp 120.000</p>
+            <button onclick="beliBuku(1)">Beli</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h3>Belajar PHP</h3>
+            <p>Budi</p>
+            <p>Rp 100.000</p>
+            <button onclick="beliBuku(2)">Beli</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h3>JavaScript Dasar</h3>
+            <p>Citra</p>
+            <p>Rp 90.000</p>
+            <button onclick="beliBuku(3)">Beli</button>
+        </div>
+    </section>
+
+    <footer>
+        © 2023 Toko Buku Online
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
